@@ -1,0 +1,58 @@
+# Sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignment files
+*.sam
+*.bam
+*.bam.bai
+*.cram
+*.crai
+
+# Variant files
+*.vcf
+*.vcf.gz
+*.bcf
+*.bcf.csi
+*.tbi
+
+# Reference genome files
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.fai
+*.dict
+
+# Genome annotation
+*.gtf
+*.gtf.gz
+
+# Quality control output
+fastqc/
+*.html
+
+# Pipeline output directories
+raw_reads/
+trim/
+trimmed_reads/
+mapping/
+remove_duplicates/
+freebayes/
+annotation/
+
+# Tool installations
+tools/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+.DS_Store
+Thumbs.db
